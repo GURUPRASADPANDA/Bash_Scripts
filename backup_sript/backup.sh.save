@@ -1,0 +1,14 @@
+#!/bin/bash
+<<note
+
+this script  takes backup of any destination path given in argument
+./backup.sh /home/guru-prasad-panda/Downloads/Devops/scripts
+
+note
+
+timestamp=$(date '+%y-%m-%d_%H-%M-%S')
+backup_dir="/home/guru-prasad-panda/Downloads/Devops/Scripts/${timestamp}_backup.zip"
+
+zip -r
+
+
